@@ -1,0 +1,62 @@
+.home {
+    min-height: 100svh;
+
+    .container {
+        @include media(575) {
+            position: static !important;
+        }
+    }
+
+    &-content {
+        border-radius: 24px;
+        border: 1px solid $color-divider;
+        max-width: 636px;
+        width: 100%;
+
+        @include media(575) {
+            background: transparent!important;
+            border: 0;
+        }
+    }
+
+    h3 {
+        font-weight: 590;
+        font-size: 24px;
+        line-height: 117%;
+        margin-bottom: 12px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 125%;
+        color: $color-grey;
+        margin-bottom: 42px;
+
+        @include media(575) {
+            margin-bottom: 24px;
+        }
+    }
+
+    .btn-main {
+        @include media(575) {
+            width: 100%;
+        }
+    }
+
+    .link {
+        font-size: 14px;
+        line-height: 143%;
+        color: $color-grey;
+        bottom: -24px;
+        left: 50%;
+        transform: translate(-50%, 100%);
+
+        @include media(575) {
+            left: 24px;
+            bottom: 80px;
+            transform: translate(0);
+            width: calc(100% - 48px);
+            text-align: center;
+        }
+    }
+}

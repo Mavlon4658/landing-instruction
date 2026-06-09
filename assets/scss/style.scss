@@ -1,0 +1,73 @@
+@import './normalize',
+        './global';
+
+body {
+    background: $color-bg;
+    color: $color-black;
+    font-family: $font-SF-pro;
+    font-weight: 400;
+}
+
+button, input, textarea, li, div {
+    font-family: $font-SF-pro;
+    font-weight: 400;
+    color: $color-black;
+}
+
+.container {
+    max-width: 852px;
+    width: calc(100% - 132px);
+    padding: 0;
+
+    @include media(575) {
+        width: calc(100% - 48px);
+    }
+}
+
+.btn {
+    &-main {
+        padding: 12px 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        background: $color-main;
+        font-size: 16px;
+        line-height: 125%;
+        text-align: center;
+        color: $color-white;
+        transition: .2s ease-in-out all;
+
+        &:hover {
+            background: $color-main-hover;
+        }
+
+        &:active {
+            background: $color-main-touch;
+        }
+    }
+
+    &-grey {
+        padding: 12px 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        font-size: 16px;
+        line-height: 125%;
+        text-align: center;
+        color: $color-white;
+        background: $color-grey;
+        transition: .2s ease-in-out all;
+
+        &:hover {
+            background: $color-grey-hover;
+        }
+
+        &:active {
+            background: $color-grey-active;
+        }
+    }
+}
+
+@import './layouts/index';

@@ -1,0 +1,43 @@
+.contact {
+    min-height: 100svh;
+    padding: 92px 0 48px;
+
+    @include media(991) {
+        padding: 80px 0 48px;
+    }
+
+    &-content {
+        max-width: 528px;
+        width: 100%;
+
+        @include media(991) {
+            max-width: 474px;
+        }
+
+        h3 {
+            font-weight: 590;
+            font-size: 24px;
+            line-height: 117%;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            gap: 12px;
+            max-width: 507px;
+        }
+
+        li, p {
+            font-size: 16px;
+            line-height: 125%;
+            
+            a {
+                color: $color-main;
+                display: inline;
+            }
+        }
+
+        p {
+            max-width: 525px;
+        }
+    }
+}

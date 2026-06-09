@@ -1,0 +1,218 @@
+.steps {
+    min-height: 100svh;
+
+    .container {
+        @include media(575) {
+            position: static !important;
+        }
+    }
+
+    .swiper {
+        overflow: visible;
+        
+        &-slide:not(.swiper-slide-active) {
+            height: 0;
+            overflow: hidden;
+        }
+    }
+
+    &-content {
+        border-radius: 24px;
+        border: 1px solid $color-divider;
+        max-width: 636px;
+        width: 100%;
+
+        @include media(575) {
+            background: transparent!important;
+            border: 0;
+            position: static !important;
+        }
+    }
+
+    h3 {
+        font-weight: 590;
+        font-size: 24px;
+        line-height: 117%;
+        margin-bottom: 12px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 125%;
+        color: $color-grey;
+        margin-bottom: 24px;
+
+        a {
+            display: inline;
+            color: $color-main;
+        }
+
+        @include media(575) {
+            margin-bottom: 24px;
+        }
+    }
+
+    .btn-main {
+        @include media(575) {
+            width: 100%;
+        }
+    }
+
+    .link {
+        font-size: 14px;
+        line-height: 143%;
+        color: $color-grey;
+        bottom: -24px;
+        left: 50%;
+        transform: translate(-50%, 100%);
+
+        @include media(575) {
+            left: 24px;
+            bottom: 80px;
+            transform: translate(0);
+            width: calc(100% - 48px);
+            text-align: center;
+        }
+    }
+
+    .line {
+        position: absolute;
+        top: 6px;
+        left: 48px;
+        width: calc(100% - 96px);
+        height: 2px;
+        border-radius: 2px;
+        background: $color-divider;
+        display: none;
+
+        @include media(575) {
+            top: 74px;
+            left: 24px;
+            width: calc(100% - 48px);
+        }
+
+        span {
+            width: calc(100% / 3);
+            height: 100%;
+            position: absolute;
+            left: 0;
+            top: 0;
+            border-radius: 2px;
+            background: $color-main
+        }
+
+        &.active-1 {
+            display: block;
+
+            span {
+                width: calc(100% / 3);
+            }
+        }
+
+        &.active-2 {
+            display: block;
+
+            span {
+                width: calc(100% / 3 * 2);
+            }
+        }
+
+        &.active-3 {
+            display: block;
+
+            span {
+                width: 100%;
+            }
+        }
+    }
+
+    .device-list {
+        --bs-gutter-x: 12px;
+        --bs-gutter-y: 12px;
+
+        &__item {
+            padding: 11px;
+            border: 1px solid $color-divider;
+            border-radius: 12px;
+            gap: 6px;
+            font-size: 16px;
+            line-height: 125%;
+            text-align: center;
+            transition: .2s ease-in-out all;
+            cursor: pointer;
+            user-select: none;
+
+            &:hover {
+                border-color: $color-main;
+                background: $color-main-fade;
+            }
+        }
+    }
+
+    .system-list {
+        --bs-gutter-x: 12px;
+        --bs-gutter-y: 12px;
+        max-width: 402px;
+
+        &__item {
+            padding: 11px;
+            border: 1px solid $color-divider;
+            border-radius: 12px;
+            gap: 6px;
+            font-size: 16px;
+            line-height: 125%;
+            text-align: center;
+            transition: .2s ease-in-out all;
+            cursor: pointer;
+            user-select: none;
+
+            &:hover {
+                border-color: $color-main;
+                background: $color-main-fade;
+            }
+        }
+    }
+
+    .btn-list {
+        --bs-gutter-x: 12px;
+        --bs-gutter-y: 12px;
+        max-width: 264px;
+
+        &__item {
+            padding: 11px;
+            border: 1px solid $color-divider;
+            border-radius: 12px;
+            gap: 6px;
+            font-size: 16px;
+            line-height: 125%;
+            text-align: center;
+            transition: .2s ease-in-out all;
+            cursor: pointer;
+            user-select: none;
+
+            &:hover {
+                border-color: $color-main;
+                background: $color-main-fade;
+            }
+        }
+    }
+
+    .btns {
+        gap: 12px;
+
+        @include media(575) {
+            width: 100%;
+
+            button, a {
+                width: 100%;
+            }
+        }
+    }
+
+    .link-btn {
+        font-size: 16px;
+        line-height: 125%;
+        text-align: center;
+        color: $color-main;
+    }
+}

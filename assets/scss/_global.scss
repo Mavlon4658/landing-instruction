@@ -1,0 +1,32 @@
+// Fonts
+$font-SF-pro: 'SF Pro Display', sans-serif;
+$font-SF-pro-text: 'SF Pro Text', sans-serif;
+// Fonts end
+
+// Colors
+$color-main: #3e8e8a;
+$color-main-touch: #2f6f6c;
+$color-grey: #a7a7a7;
+$color-black: #000;
+$color-white: #fff;
+$color-divider: #e5e7eb;
+$color-main-fade: rgba(62, 142, 138, 0.1);
+$color-bg: #f3f4f6;
+$color-fade: rgba(28, 17, 10, 0.4);
+$color-main-hover: rgba(79, 167, 162, 0.98);
+$color-grey-hover: #969696;
+$color-grey-active: #868686;
+// Colors end
+
+@mixin media($value) {
+    @if ($value < 0) {
+        @media screen and (min-width: calc($value * (-1)) + 'px') {
+            @content;
+        }
+
+    } @else {
+        @media screen and (max-width: $value + 'px') {
+            @content;
+        }
+    }
+}
