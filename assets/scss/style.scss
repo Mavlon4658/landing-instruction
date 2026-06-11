@@ -6,6 +6,10 @@ body {
     color: $color-black;
     font-family: $font-SF-pro;
     font-weight: 400;
+
+    @include media(767) {
+        background: #fff !important;
+    }
 }
 
 button, input, textarea, li, div {

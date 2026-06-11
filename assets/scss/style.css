@@ -74,6 +74,11 @@ body {
   font-family: "SF Pro Display", sans-serif;
   font-weight: 400;
 }
+@media screen and (max-width: 767px) {
+  body {
+    background: #fff !important;
+  }
+}
 
 button, input, textarea, li, div {
   font-family: "SF Pro Display", sans-serif;
@@ -136,11 +141,115 @@ button, input, textarea, li, div {
   width: 44px;
 }
 
-@media screen and (max-width: 575px) {
-  .menu {
-    width: 100% !important;
-    padding-right: 12px !important;
+.menu {
+  display: none;
+  z-index: 10;
+}
+.menu-bg {
+  background: rgba(28, 17, 10, 0.4);
+  z-index: 1;
+}
+.menu-content {
+  width: 204px;
+  height: 100svh;
+  z-index: 2;
+}
+@media screen and (max-width: 991px) {
+  .menu-content {
+    width: 312px;
   }
+}
+@media screen and (max-width: 575px) {
+  .menu-content {
+    width: calc(100% + 24px);
+    margin-left: -24px;
+  }
+}
+.menu-content::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100%;
+  background: #fff;
+}
+.menu.active {
+  display: block;
+}
+@keyframes menuBgActive {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes menuContentActive {
+  from {
+    transform: translateX(50vw);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@media screen and (max-width: 575px) {
+  @keyframes menuContentActive {
+    from {
+      transform: translateX(100vw);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}
+.menu.active .menu-bg {
+  animation: menuBgActive 0.3s linear 1;
+}
+.menu.active .menu-content {
+  animation: menuContentActive 0.3s linear 1;
+}
+.menu.end-active {
+  display: block;
+}
+@keyframes menuBgEndActive {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes menuContentEndActive {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(50vw);
+  }
+}
+@media screen and (max-width: 575px) {
+  @keyframes menuContentEndActive {
+    from {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(100vw);
+    }
+  }
+}
+.menu.end-active .menu-bg {
+  animation: menuBgEndActive 0.3s linear 1;
+  opacity: 0;
+}
+.menu.end-active .menu-content {
+  animation: menuContentEndActive 0.3s linear 1;
+  opacity: 0;
 }
 .menu-head button {
   width: 44px;

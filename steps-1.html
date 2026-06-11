@@ -25,31 +25,37 @@
                 <a href="/" class="header-logo">
                     <img src="./assets/images/logo.svg" alt="">
                 </a>
-                <button class="bars d-flex align-items-center justify-content-center" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                <button class="bars d-flex align-items-center justify-content-center">
                     <img src="./assets/images/bars.svg" alt="">
                 </button>
             </div>
         </header>
         <!-- Header end -->
 
-
-        <div class="offcanvas offcanvas-end p-4 menu" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
-            <div class="menu-head d-flex align-items-center justify-content-end mb-4">
-                <button class="d-flex align-items-center justify-content-center" type="button" data-bs-dismiss="offcanvas" aria-label="Close">
-                    <img src="./assets/images/times.svg" alt="">
-                </button>
+        <div class="menu position-fixed w-100 h-100">
+            <div class="menu-bg position-absolute start-0 top-0 w-100 h-100"></div>
+            <div class="menu-dialog">
+                <div class="container d-flex justify-content-end">
+                    <div class="menu-content py-4 ps-4 position-relative">
+                        <div class="menu-head d-flex align-items-center justify-content-end mb-4">
+                            <button class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/images/times.svg" alt="">
+                            </button>
+                        </div>
+                        <ul class="menu-navs d-flex flex-column">
+                            <li>
+                                <a href="#">VIP net</a>
+                            </li>
+                            <li>
+                                <a href="#">Safe DNS</a>
+                            </li>
+                            <li>
+                                <a href="#">Контакты</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <ul class="menu-navs d-flex flex-column">
-                <li>
-                    <a href="#">VIP net</a>
-                </li>
-                <li>
-                    <a href="#">Safe DNS</a>
-                </li>
-                <li>
-                    <a href="#">Контакты</a>
-                </li>
-            </ul>
         </div>
         
         <main>
